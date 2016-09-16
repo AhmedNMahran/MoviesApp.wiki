@@ -6,6 +6,13 @@ This is my graduation project at Google's Mobile App Launchpad (MAL) held in Egy
 You can get Movies either by **Most Popular** or  **Top Rated**
 clicking on the movie will view its details, where you can view a list of reviews or trailers below the movie's info.
 
+#Important
+in: app/build.gradle you have to put your api key from [The Movie DB](https://www.themoviedb.org/) and replace it here 
+`buildConfigField "String", "API_KEY", ""`
+
+#Screenshots
+![Screenshot](https://github.com/AhmedNMahran/MoviesApp/blob/master/device-2016-09-16-145335.png)![Screenshot](https://github.com/AhmedNMahran/MoviesApp/blob/master/device-2016-09-16-145443.png)![Screenshot](https://github.com/AhmedNMahran/MoviesApp/blob/master/device-2016-09-16-145507.png)![Screenshot](https://github.com/AhmedNMahran/MoviesApp/blob/master/device-2016-09-16-145716.png)
+
 # Libraries Used
 The app uses Native [HTTPURLConnection](https://developer.android.com/reference/java/net/HttpURLConnection.html) which comes with the Android SDK.
 
